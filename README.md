@@ -22,6 +22,7 @@ Some of the technologies and tools used:
 * [EasyAppIcon](https://easyappicon.com/)
 * [UxWing](https://uxwing.com/)
 * [Coolors](https://coolors.co/)
+
   ---  
 App Distribution
 
